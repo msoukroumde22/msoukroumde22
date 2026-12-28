@@ -111,6 +111,7 @@ Je souhaite poursuivre en **thèse en économie urbaine et économie du logement
 
 ## Contact
 
+- **Portfolio** : [msoukroumde22.github.io](https://msoukroumde22.github.io)
 - **LinkedIn** : [linkedin.com/in/marcel-soukroumde-243801270](https://www.linkedin.com/in/marcel-soukroumde-243801270)
 - **GitHub** : [github.com/msoukroumde22](https://github.com/msoukroumde22)
 - **Langues** : français (C1), anglais (B2)
