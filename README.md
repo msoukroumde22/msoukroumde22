@@ -1,29 +1,40 @@
 # Marcel Soukroumde
 
-Étudiant en Master 2 Économie du développement (parcours Développement durable) au CERDI, Université Clermont Auvergne. Lauréat de la bourse d'excellence Eiffel. Je viens du Burkina Faso et je vis à Clermont-Ferrand.
+Étudiant en Master 2 Économie du développement (parcours Développement durable) au CERDI, Université Clermont Auvergne. Boursier Eiffel et lauréat de la bourse de recherche Mitacs Globalink. Je viens du Burkina Faso et je vis à Clermont-Ferrand.
 
 Je travaille sur l'énergie, l'économie minière, la pauvreté et les inégalités en Afrique subsaharienne, avec les outils de la microéconométrie et de l'évaluation des politiques publiques. Mon projet de thèse porte sur l'électrification et ses effets sur la pauvreté.
 
 ## Expérience
 
-**Assistant de recherche vacataire**, laboratoire ERUDITE, Université Paris-Est Créteil (depuis octobre 2026, à distance)
+**Assistant de recherche vacataire**, laboratoire ERUDITE, Université Paris-Est Créteil et Université Gustave Eiffel (depuis octobre 2026, à distance)
 - Revue de littérature ciblée sur les thèmes de l'équipe
-- Collecte, organisation et nettoyage de données
-- Scripts de web scraping et analyse exploratoire
+- Constitution et nettoyage de bases de données (valeurs manquantes, points aberrants)
+- Web scraping sous Python (requêtes et API) et analyse exploratoire
 
 **Assistant de recherche, stage Mitacs Globalink**, Université du Québec à Rimouski (juin à août 2026)
 - Étude des politiques de gestion intégrée des zones côtières du Saint-Laurent
 - Analyse de la gouvernance des tables de concertation régionales et des comités ZIP
-- Cartographie du réseau d'acteurs sous Gephi
+- Revue systématique de littérature (protocole PRISMA, 178 documents) et cartographie du réseau d'acteurs sous Gephi
+- Rapport de 163 pages et communication co-signée, soumise au 94e Congrès de l'Acfas
 
-**Tuteur en statistique et économétrie**, Université Clermont Auvergne (automne 2026)
-- Accompagnement d'étudiants de M1 en techniques quantitatives
+**Tuteur en statistique et économétrie**, Université Clermont Auvergne (depuis septembre 2026)
+- Séances hebdomadaires auprès d'étudiants de M1 en techniques quantitatives
 
 ## Formation
 
-- **Master 2 Économie du développement**, CERDI, Université Clermont Auvergne (2026-2027)
-- **Master 1 Économie du développement**, CERDI, major de promotion (2025-2026)
-- **Université Thomas Sankara**, Ouagadougou (avant 2025)
+| Période | Diplôme | Établissement |
+|---|---|---|
+| 2026-2027 | Master 2 Économie du développement, parcours Développement durable (en cours) | CERDI, Université Clermont Auvergne |
+| 2025-2026 | Master 1 Économie du développement, major de promotion (1er sur 24) | CERDI, Université Clermont Auvergne |
+| 2024-2025 | Master 1 Ingénierie statistique et économique | Université Thomas Sankara, Ouagadougou |
+| 2021-2024 | Licence Sciences économiques et de gestion, macroéconomie et gestion du développement, mention Très Bien en L3 | Université Thomas Sankara, Ouagadougou |
+
+## Distinctions
+
+- Bourse de recherche internationale Mitacs Globalink, Canada (2026)
+- Membre du jury du Prix Public des Jeunes Chercheurs (2026)
+- Bourse d'excellence Eiffel (2025)
+- Bourse d'excellence du Gouvernement du Burkina Faso (2023)
 
 ## Engagement
 
@@ -43,8 +54,10 @@ Je travaille sur l'énergie, l'économie minière, la pauvreté et les inégalit
 
 ## Compétences
 
-- **Logiciels** : R, Stata, Python, SPSS, Gephi, NVivo, LaTeX, Zotero
-- **Méthodes** : données de panel, variables qualitatives, séries temporelles, ACP, web scraping, revue systématique de littérature
+- **Logiciels** : R, Stata, Python, Excel, SPSS, QGIS, Gephi, NVivo, LaTeX, Zotero
+- **Économétrie** : données de panel, diagnostics de spécification et d'endogénéité, régression quantile et robuste, variables qualitatives, séries temporelles
+- **Statistique d'enquête** : plans de sondage, pondérations, redressement
+- **Indicateurs et données** : ACP et indices composites, nettoyage et appariement de bases, web scraping
 - **Langues** : français (C1), anglais (B2)
 - **Certification** : modélisation macroéconomique pour le développement durable, IDEP, 2025
 
