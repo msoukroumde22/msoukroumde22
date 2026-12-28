@@ -36,7 +36,7 @@ Mes recherches portent sur l'**économie urbaine** et l'**économie du logement*
 
 ## Projets
 
-Chaque dépôt contient le code, les données diffusables et une page de résultats détaillés.
+Chaque dépôt public contient le code, les données diffusables et une page de résultats détaillés.
 
 ### 1. [Dépenses publiques de santé et mortalité infantile dans l'UEMOA](https://github.com/msoukroumde22/L-impact-des-d-penses-publiques-de-sant-sur-la-mortalit-infantile-dans-les-pays-de-l-UEMOA) (R, Stata)
 Panel de 8 pays, 2000 à 2022, 184 observations. Travail collectif de Master 1.
@@ -44,7 +44,7 @@ Panel de 8 pays, 2000 à 2022, 184 observations. Travail collectif de Master 1.
 - Effets fixes avec erreurs de Driscoll-Kraay : 1 % de dépenses publiques en plus va avec 0,064 décès de moins pour 1 000 naissances.
 - Tests de robustesse : l'effet n'est plus significatif avec des erreurs groupées par pays ou des effets d'année.
 
-### 2. [Gouvernance du Saint-Laurent : réseau d'acteurs](https://github.com/msoukroumde22/TRAJECTOIRE-D-UN-DISPOSITIF-DE-GOUVERNANCE-CONCERTEE) (Gephi, R)
+### 2. Gouvernance du Saint-Laurent : réseau d'acteurs (Gephi, R, dépôt privé)
 Partie quantitative de mon stage de recherche Mitacs à l'Université du Québec à Rimouski.
 - Réseau de 42 acteurs et 50 liens reconstitué à partir des documents officiels.
 - Mesures de densité, de modularité et d'intermédiarité, avec et sans les sièges sectoriels.
