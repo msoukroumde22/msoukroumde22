@@ -38,34 +38,39 @@ Mes recherches portent sur l'**économie urbaine** et l'**économie du logement*
 
 Chaque dépôt public contient le code, les données diffusables et une page de résultats détaillés.
 
-### 1. [Dépenses publiques de santé et mortalité infantile dans l'UEMOA](https://github.com/msoukroumde22/L-impact-des-d-penses-publiques-de-sant-sur-la-mortalit-infantile-dans-les-pays-de-l-UEMOA) (R, Stata)
+### 1. [Dette publique du Burkina Faso, 2015 à 2025](https://github.com/msoukroumde22/burkina-dette-publique) (R)
+Comparaison des emprunts sous Roch Kaboré et Ibrahim Traoré, par année de pouvoir.
+- Données du Trésor, du FMI et de la Banque mondiale, avec contrôle croisé : 1,7 point de PIB d'écart au plus.
+- Emprunts bruts : 1 718 milliards de FCFA par an contre 1 081. Hausse de la dette : 4,7 % du PIB par an contre 6,6 %.
+
+### 2. [Dépenses publiques de santé et mortalité infantile dans l'UEMOA](https://github.com/msoukroumde22/L-impact-des-d-penses-publiques-de-sant-sur-la-mortalit-infantile-dans-les-pays-de-l-UEMOA) (R, Stata)
 Panel de 8 pays, 2000 à 2022, 184 observations. Travail collectif de Master 1.
 - Indice d'immunisation construit par ACP sur quatre vaccins, le premier axe portant 84,3 % de la variance.
 - Effets fixes avec erreurs de Driscoll-Kraay : 1 % de dépenses publiques en plus va avec 0,064 décès de moins pour 1 000 naissances.
 - Tests de robustesse : l'effet n'est plus significatif avec des erreurs groupées par pays ou des effets d'année.
 
-### 2. Gouvernance du Saint-Laurent : réseau d'acteurs (Gephi, R, dépôt privé)
+### 3. Gouvernance du Saint-Laurent : réseau d'acteurs (Gephi, R, dépôt privé)
 Partie quantitative de mon stage de recherche Mitacs à l'Université du Québec à Rimouski.
 - Réseau de 42 acteurs et 50 liens reconstitué à partir des documents officiels.
 - Mesures de densité, de modularité et d'intermédiarité, avec et sans les sièges sectoriels.
 - Le réseau est très peu dense (0,029) et repose sur un acteur charnière, Stratégies Saint-Laurent.
 
-### 3. [Projection de la population du Portugal](https://github.com/msoukroumde22/portugal-leslie) (R)
+### 4. [Projection de la population du Portugal](https://github.com/msoukroumde22/portugal-leslie) (R)
 Population féminine de 2020 à 2025 par la matrice de Leslie, données Eurostat et Human Mortality Database. Travail en binôme.
 - Taux net de reproduction de 0,69 et 27,6 % de femmes de 65 ans ou plus en 2025.
 - Comparaison avec la population observée : 420 000 femmes de plus que la projection sans migration, surtout aux âges actifs.
 
-### 4. [Fécondité et mortalité au Togo](https://github.com/msoukroumde22/togo-eds) (R, Stata)
+### 5. [Fécondité et mortalité au Togo](https://github.com/msoukroumde22/togo-eds) (R, Stata)
 Enquêtes démographiques et de santé de 1998 et 2013-2014. Travail en binôme.
 - La mortalité avant 5 ans passe de 145 à 90 pour 1 000, la fécondité de 5,1 à 4,9 enfants par femme.
 - Les inégalités régionales augmentent : le rapport entre régions extrêmes passe de 1,5 à 2,1.
 
-### 5. [Mortalité des enfants au Ghana](https://github.com/msoukroumde22/ghana-mortalite-indirecte) (R, Stata)
+### 6. [Mortalité des enfants au Ghana](https://github.com/msoukroumde22/ghana-mortalite-indirecte) (R, Stata)
 Estimation indirecte à partir de l'enquête de 2022, méthode de Brass-Trussell. Travail en binôme.
 - Conversion des proportions d'enfants décédés en probabilités de décès, avec la table-type Princeton Nord.
 - Pour les filles, écart de moins de 4 points avec les estimations de l'UNICEF sur la mortalité avant 5 ans.
 
-### 6. [Approbation des présidents américains](https://github.com/msoukroumde22/presidents-arima) (R)
+### 7. [Approbation des présidents américains](https://github.com/msoukroumde22/presidents-arima) (R)
 Modélisation SARIMA d'une série trimestrielle, 1945 à 1974. Travail en binôme.
 - Sélection du modèle, diagnostic des résidus et prévisions à quatre trimestres.
 - Test hors échantillon : le modèle manuel ne fait pas mieux que le modèle automatique, plus simple.
