@@ -1,66 +1,116 @@
-# Marcel Soukroumde
+# Marcel Soukroumde | Économie du développement et économétrie appliquée
 
-Étudiant en Master 2 Économie du développement (parcours Développement durable) au CERDI, Université Clermont Auvergne. Boursier Eiffel et lauréat de la bourse de recherche Mitacs Globalink. Je viens du Burkina Faso et je vis à Clermont-Ferrand.
+Étudiant en **Master 2 Économie du développement**, parcours Développement durable, au **CERDI** (Université Clermont Auvergne). Major de promotion de Master 1, boursier Eiffel et lauréat de la bourse de recherche Mitacs Globalink.
 
-Je travaille sur l'énergie, l'économie minière, la pauvreté et les inégalités en Afrique subsaharienne, avec les outils de la microéconométrie et de l'évaluation des politiques publiques. Mon projet de thèse porte sur l'électrification et ses effets sur la pauvreté.
+Je travaille sur l'énergie, l'économie minière, la pauvreté et les inégalités en Afrique subsaharienne. J'utilise la microéconométrie, la statistique d'enquête et l'analyse démographique pour évaluer des politiques publiques et construire des indicateurs lisibles.
 
-## Expérience
+---
 
-**Assistant de recherche vacataire**, laboratoire ERUDITE, Université Paris-Est Créteil et Université Gustave Eiffel (depuis octobre 2026, à distance)
-- Revue de littérature ciblée sur les thèmes de l'équipe
-- Constitution et nettoyage de bases de données (valeurs manquantes, points aberrants)
-- Web scraping sous Python (requêtes et API) et analyse exploratoire
+## Domaines de compétence
 
-**Assistant de recherche, stage Mitacs Globalink**, Université du Québec à Rimouski (juin à août 2026)
-- Étude des politiques de gestion intégrée des zones côtières du Saint-Laurent
-- Analyse de la gouvernance des tables de concertation régionales et des comités ZIP
-- Revue systématique de littérature (protocole PRISMA, 178 documents) et cartographie du réseau d'acteurs sous Gephi
-- Rapport de 163 pages et communication co-signée, soumise au 94e Congrès de l'Acfas
+- **Économétrie appliquée**
+  Données de panel (effets fixes et aléatoires, erreurs de Driscoll-Kraay), diagnostics de spécification et d'endogénéité, régression quantile et robuste, variables qualitatives, séries temporelles.
 
-**Tuteur en statistique et économétrie**, Université Clermont Auvergne (depuis septembre 2026)
-- Séances hebdomadaires auprès d'étudiants de M1 en techniques quantitatives
+- **Statistique d'enquête et démographie**
+  Plans de sondage, pondérations et redressement. Fécondité et mortalité à partir des enquêtes démographiques et de santé, estimation indirecte, projection de population.
 
-## Formation
+- **Indicateurs et données**
+  Indices composites par analyse en composantes principales, nettoyage et appariement de bases, web scraping sous Python (requêtes et API).
 
-| Période | Diplôme | Établissement |
-|---|---|---|
-| 2026-2027 | Master 2 Économie du développement, parcours Développement durable (en cours) | CERDI, Université Clermont Auvergne |
-| 2025-2026 | Master 1 Économie du développement, major de promotion (1er sur 24) | CERDI, Université Clermont Auvergne |
-| 2024-2025 | Master 1 Ingénierie statistique et économique | Université Thomas Sankara, Ouagadougou |
-| 2021-2024 | Licence Sciences économiques et de gestion, macroéconomie et gestion du développement, mention Très Bien en L3 | Université Thomas Sankara, Ouagadougou |
+- **Analyse institutionnelle et réseaux**
+  Revue systématique de littérature (protocole PRISMA), codage de documents, cartographie de réseaux d'acteurs.
 
-## Distinctions
+---
 
+## Outils
+
+| Domaine | Outils |
+|---|---|
+| **Statistique et économétrie** | R, Stata, Python, SPSS, Excel |
+| **Packages R** | plm, FactoMineR, forecast, quantreg, igraph, ggplot2 |
+| **Cartes et réseaux** | QGIS, Gephi |
+| **Analyse qualitative et bibliographie** | NVivo, Zotero |
+| **Rédaction** | LaTeX |
+
+---
+
+## Projets
+
+Chaque dépôt contient le code, les données diffusables et une page de résultats détaillés.
+
+### 1. [Dépenses publiques de santé et mortalité infantile dans l'UEMOA](https://github.com/msoukroumde22/L-impact-des-d-penses-publiques-de-sant-sur-la-mortalit-infantile-dans-les-pays-de-l-UEMOA) (R, Stata)
+Panel de 8 pays, 2000 à 2022, 184 observations. Travail collectif de Master 1.
+- Indice d'immunisation construit par ACP sur quatre vaccins, le premier axe portant 84,3 % de la variance.
+- Effets fixes avec erreurs de Driscoll-Kraay : 1 % de dépenses publiques en plus va avec 0,064 décès de moins pour 1 000 naissances.
+- Tests de robustesse : l'effet n'est plus significatif avec des erreurs groupées par pays ou des effets d'année.
+
+### 2. [Gouvernance du Saint-Laurent : réseau d'acteurs](https://github.com/msoukroumde22/TRAJECTOIRE-D-UN-DISPOSITIF-DE-GOUVERNANCE-CONCERTEE) (Gephi, R)
+Partie quantitative de mon stage de recherche Mitacs à l'Université du Québec à Rimouski.
+- Réseau de 42 acteurs et 50 liens reconstitué à partir des documents officiels.
+- Mesures de densité, de modularité et d'intermédiarité, avec et sans les sièges sectoriels.
+- Le réseau est très peu dense (0,029) et repose sur un acteur charnière, Stratégies Saint-Laurent.
+
+### 3. [Projection de la population du Portugal](https://github.com/msoukroumde22/portugal-leslie) (R)
+Population féminine de 2020 à 2025 par la matrice de Leslie, données Eurostat et Human Mortality Database. Travail en binôme.
+- Taux net de reproduction de 0,69 et 27,6 % de femmes de 65 ans ou plus en 2025.
+- Comparaison avec la population observée : 420 000 femmes de plus que la projection sans migration, surtout aux âges actifs.
+
+### 4. [Fécondité et mortalité au Togo](https://github.com/msoukroumde22/togo-eds) (R, Stata)
+Enquêtes démographiques et de santé de 1998 et 2013-2014. Travail en binôme.
+- La mortalité avant 5 ans passe de 145 à 90 pour 1 000, la fécondité de 5,1 à 4,9 enfants par femme.
+- Les inégalités régionales augmentent : le rapport entre régions extrêmes passe de 1,5 à 2,1.
+
+### 5. [Mortalité des enfants au Ghana](https://github.com/msoukroumde22/ghana-mortalite-indirecte) (R, Stata)
+Estimation indirecte à partir de l'enquête de 2022, méthode de Brass-Trussell. Travail en binôme.
+- Conversion des proportions d'enfants décédés en probabilités de décès, avec la table-type Princeton Nord.
+- Pour les filles, écart de moins de 4 points avec les estimations de l'UNICEF sur la mortalité avant 5 ans.
+
+### 6. [Approbation des présidents américains](https://github.com/msoukroumde22/presidents-arima) (R)
+Modélisation SARIMA d'une série trimestrielle, 1945 à 1974. Travail en binôme.
+- Sélection du modèle, diagnostic des résidus et prévisions à quatre trimestres.
+- Test hors échantillon : le modèle manuel ne fait pas mieux que le modèle automatique, plus simple.
+
+---
+
+## Formation et expérience
+
+**CERDI, Université Clermont Auvergne** | *2025 à aujourd'hui*
+Master Économie du développement, parcours Développement durable. **Major de promotion en Master 1 (1er sur 24).**
+Cours : microéconométrie appliquée, évaluation d'impact, techniques de sondage, économie de l'environnement.
+
+**Université Thomas Sankara, Ouagadougou** | *2021 à 2025*
+Master 1 Ingénierie statistique et économique (2024-2025).
+Licence Sciences économiques et de gestion, macroéconomie et gestion du développement (2021-2024), mention Très Bien en L3.
+
+**Expérience de recherche et d'enseignement**
+- **Assistant de recherche**, laboratoire ERUDITE, UPEC et Université Gustave Eiffel *(depuis octobre 2026)* : revue de littérature, constitution de bases de données, web scraping et analyse exploratoire.
+- **Tuteur en statistique et économétrie**, Université Clermont Auvergne *(depuis septembre 2026)* : séances hebdomadaires pour des étudiants de M1.
+- **Assistant de recherche, stage Mitacs Globalink**, Université du Québec à Rimouski *(juin à août 2026)* : analyse comparative de six territoires, revue de 178 documents, rapport de 163 pages et communication co-signée soumise au 94e Congrès de l'Acfas.
+
+**Engagement**
+- **Jeune ambassadeur de l'UNICEF France**, Clermont-Ferrand *(depuis octobre 2025)*.
+- **Coordonnateur du club panafricaniste Thomas Sankara**, Ouagadougou *(2022 à 2025)*.
+
+**Distinctions et certification**
 - Bourse de recherche internationale Mitacs Globalink, Canada (2026)
 - Membre du jury du Prix Public des Jeunes Chercheurs (2026)
 - Bourse d'excellence Eiffel (2025)
 - Bourse d'excellence du Gouvernement du Burkina Faso (2023)
+- Modélisation macroéconomique pour le développement durable, IDEP (2025)
 
-## Engagement
+---
 
-- **Jeune ambassadeur de l'UNICEF France**, Clermont-Ferrand (depuis octobre 2025) : droits de l'enfant et accès à une éducation de qualité
-- **Coordonnateur du club panafricaniste Thomas Sankara** (2022-2025)
+## Objectif
 
-## Projets
+Je prépare un projet de **thèse sur l'électrification et ses effets sur la pauvreté en Afrique subsaharienne**. Je m'intéresse aux équipes de recherche et aux institutions qui travaillent sur :
+- **l'accès à l'énergie et la transition énergétique**
+- **l'économie minière et la gestion des ressources naturelles**
+- **la mesure de la pauvreté et des inégalités**
 
-| Projet | Méthode |
-|---|---|
-| [Dépenses de santé et mortalité infantile dans l'UEMOA](https://github.com/msoukroumde22/L-impact-des-d-penses-publiques-de-sant-sur-la-mortalit-infantile-dans-les-pays-de-l-UEMOA) | Panel à effets fixes, ACP |
-| [Gouvernance du Saint-Laurent](https://github.com/msoukroumde22/TRAJECTOIRE-D-UN-DISPOSITIF-DE-GOUVERNANCE-CONCERTEE) | Analyse de réseau |
-| [Projection de la population du Portugal](https://github.com/msoukroumde22/portugal-leslie) | Matrice de Leslie |
-| [Fécondité et mortalité au Togo](https://github.com/msoukroumde22/togo-eds) | Enquêtes démographiques et de santé |
-| [Mortalité des enfants au Ghana](https://github.com/msoukroumde22/ghana-mortalite-indirecte) | Estimation indirecte |
-| [Approbation des présidents américains](https://github.com/msoukroumde22/presidents-arima) | Séries temporelles, SARIMA |
-
-## Compétences
-
-- **Logiciels** : R, Stata, Python, Excel, SPSS, QGIS, Gephi, NVivo, LaTeX, Zotero
-- **Économétrie** : données de panel, diagnostics de spécification et d'endogénéité, régression quantile et robuste, variables qualitatives, séries temporelles
-- **Statistique d'enquête** : plans de sondage, pondérations, redressement
-- **Indicateurs et données** : ACP et indices composites, nettoyage et appariement de bases, web scraping
-- **Langues** : français (C1), anglais (B2)
-- **Certification** : modélisation macroéconomique pour le développement durable, IDEP, 2025
+---
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/marcel-soukroumde-243801270)
+- **LinkedIn** : [linkedin.com/in/marcel-soukroumde-243801270](https://www.linkedin.com/in/marcel-soukroumde-243801270)
+- **GitHub** : [github.com/msoukroumde22](https://github.com/msoukroumde22)
+- **Langues** : français (C1), anglais (B2)
