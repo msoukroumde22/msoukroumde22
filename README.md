@@ -1,8 +1,8 @@
-# Marcel Soukroumde | Économie du développement et économétrie appliquée
+# Marcel Soukroumde | Économie urbaine, logement et économétrie appliquée
 
 Étudiant en **Master 2 Économie du développement**, parcours Développement durable, au **CERDI** (Université Clermont Auvergne). Major de promotion de Master 1, boursier Eiffel et lauréat de la bourse de recherche Mitacs Globalink.
 
-Je travaille sur l'énergie, l'économie minière, la pauvreté et les inégalités en Afrique subsaharienne. J'utilise la microéconométrie, la statistique d'enquête et l'analyse démographique pour évaluer des politiques publiques et construire des indicateurs lisibles.
+Mes recherches portent sur l'**économie urbaine** et l'**économie du logement**. J'utilise la microéconométrie, la statistique d'enquête et l'analyse démographique pour évaluer des politiques publiques et construire des indicateurs lisibles.
 
 ---
 
@@ -102,10 +102,10 @@ Licence Sciences économiques et de gestion, macroéconomie et gestion du dével
 
 ## Objectif
 
-Je prépare un projet de **thèse sur l'électrification et ses effets sur la pauvreté en Afrique subsaharienne**. Je m'intéresse aux équipes de recherche et aux institutions qui travaillent sur :
-- **l'accès à l'énergie et la transition énergétique**
-- **l'économie minière et la gestion des ressources naturelles**
-- **la mesure de la pauvreté et des inégalités**
+Je souhaite poursuivre en **thèse en économie urbaine et économie du logement**. Je m'intéresse en particulier :
+- **au coût de la localisation** : logement, transport et temps de trajet
+- **aux choix de localisation des ménages**
+- **aux inégalités d'accès au logement et entre territoires**
 
 ---
 
